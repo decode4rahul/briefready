@@ -61,7 +61,7 @@ Prompting alone cannot guarantee zero hallucination. `src/lib/verifier.ts` sits 
 
 ### Installation
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/decode4rahul/briefready.git
 cd briefready
 npm install
 ```
