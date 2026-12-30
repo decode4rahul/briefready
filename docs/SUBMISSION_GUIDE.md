@@ -43,10 +43,10 @@ This document maps **BriefReady** directly to every requirement and judging crit
 ### 6. Development Plan & Role Allocation
 | Milestone | Deliverable | Owner |
 |---|---|---|
-| M1 — Core Engine | Types, vague-term lexicon, deterministic verifier, offline fallback | `[Member Name / Role]` |
-| M2 — AI & API | `POST /api/analyze` with Gemini 2.5 Flash structured schema + injection guard | `[Member Name / Role]` |
-| M3 — Workspace UI | Split-screen highlighter, audit cards, editable brief/checklist, question builder | `[Member Name / Role]` |
-| M4 — Hardening & 3 Improvements | Clarity score, follow-up reply merger, custom watchlist, PDF print, Vitest suite | `[Member Name / Role]` |
+| M1 — Core Engine | Types, vague-term lexicon, deterministic verifier, offline fallback | Rahul Gautam (Solo Lead / Full-Stack) |
+| M2 — AI & API | `POST /api/analyze` with Gemini 2.5 Flash structured schema + injection guard | Rahul Gautam (Solo Lead / Full-Stack) |
+| M3 — Workspace UI | Split-screen highlighter, audit cards, editable brief/checklist, question builder | Rahul Gautam (Solo Lead / Full-Stack) |
+| M4 — Hardening & 3 Improvements | Clarity score, follow-up reply merger, custom watchlist, PDF print, Vitest suite | Rahul Gautam (Solo Lead / Full-Stack) |
 
 ---
 
@@ -76,15 +76,14 @@ This document maps **BriefReady** directly to every requirement and judging crit
 ### Testing & Reliability Evidence
 - **Automated Unit Tests (`npm test`):** 7 Vitest assertions in `src/lib/__tests__/verifier.test.ts` verifying exact substring offsets, hallucination downgrades, built-in & custom vague-term detection, `"To be confirmed"` non-invention enforcement, clarity scoring, and fallback mode across all 3 presets.
 - **Build & Type Verification (`npm run build`):** Verified zero TypeScript, ESLint, or Next.js production bundle errors.
-- **Live User Testing Log (fill in with real testers):**
-  - Tester 1 (`[Name / Role]`): `[What they tested & feedback]`
-  - Tester 2 (`[Name / Role]`): `[What they tested & feedback]`
+- **Live User Testing Log (add real tester feedback before Round 2/3 upload):**
+  - Tester 1 (`[Real Tester Name / Role]`): `[Record real feedback observed]`
+  - Tester 2 (`[Real Tester Name / Role]`): `[Record real feedback observed]`
 
 ### Participant & Contribution Details
 | Participant | Role | Specific Contribution |
 |---|---|---|
-| `[Participant 1 Name]` | `[e.g. Full-Stack / Lead]` | `[Describe your exact contribution]` |
-| `[Participant 2 Name]` | `[Optional]` | `[Describe exact contribution]` |
+| Rahul Gautam | Solo Builder / Full-Stack Lead | Product plan, architecture, Next.js 15 UI, deterministic verifier, Gemini 2.5 Flash integration, Vitest tests, and documentation |
 
 ### Known Limitations & Realistic Future Roadmap
 - **Known Limitations:** Single-thread text input (no file/PDF attachment ingestion yet); Fallback Mode relies on heuristic pattern matching; PDF export uses browser Print-to-PDF rather than server-rendered `.pdf` files.
